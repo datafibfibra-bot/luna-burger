@@ -1,0 +1,540 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    font-size: 100%;
+}
+
+body {
+    height: 100%;
+    margin: 0;
+    background: white;
+    overflow-x: hidden;
+}
+
+header {
+    display: flex;
+    align-items: center;
+}
+
+header .logo {
+    max-width: 200px;
+    max-height: 200px;
+}
+
+header .banner {
+    height: 100%;
+    width: 100%;
+}
+
+article {
+    background-color: whitesmoke;
+    height: auto;
+    width: auto;
+
+}
+
+/* Barra navegador */
+.browser-bar {
+    background: #0b135c;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Top */
+.text-area-luna {
+    background-color: whitesmoke;
+    text-align: flex-end;
+    margin-bottom: 20px;
+}
+
+.logo {
+    width: 200px;
+    display: flex;
+    cursor: pointer;
+}
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+    background-color: #4033f7;
+}
+
+nav ul {
+    height: 35px;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 0 20px;
+}
+
+nav ul li a {
+    margin: 10px;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+
+nav ul li a:hover {
+    background-color: #e47a24;
+    color: white;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #dfe0e7;
+    font-size: 20px;
+    border: 0 25px;
+}
+
+.icon {
+    display: none;
+}
+
+/* Sección principal */
+.cuerpo-de-pagina {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 35px;
+    background-color: whitesmoke;
+}
+
+.btn-pedir {
+    padding: 12px 40px;
+    background: #1000f5;
+    border: none;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    align-content: space-around;
+}
+
+.image-box img {
+    width: 400px;
+    border-radius: 5px;
+}
+
+.image-box3 img {
+    width: 400px;
+    border-radius: 5px;
+}
+
+/* Info boxes */
+.info-boxes {
+    background-color: #e47a24;
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 20px;
+
+}
+
+.form-box2 {
+    background-color: white;
+    width: 300px;
+    height: 200px;
+    border: 2px solid black;
+    text-align: justify;
+    justify-items: flex-start;
+    margin: 10px;
+    padding: 40px;
+}
+
+.form-box2 ul {
+    text-align: justify;
+    list-style: none;
+}
+
+.form-box2 h3 {
+    text-align: center;
+
+}
+
+.icono-metodo-de-pago img {
+    width: 50px;
+    margin: 2px;
+    cursor: pointer;
+    justify-content: center;
+}
+
+.form-box2 h2 {
+    text-align: justify;
+}
+
+.equipo-grid2 {
+    display: grid;
+    gap: 25px;
+}
+
+.miembro2 {
+    text-align: justify;
+    font-size: 13px;
+}
+
+.miembro2 h3 {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.miembro2 p {
+    text-align: justify;
+    margin-bottom: 20px;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #444;
+}
+
+.miembro2 img {
+    width: 150px;
+    height: 120px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.miembro2 strong {
+    font-size: 18px;
+}
+
+/* Footer */
+.footer {
+    background: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 20px;
+}
+
+.footer-section p {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 8px 0 3px;
+    cursor: pointer;
+}
+
+.footer-logo img {
+    width: 180px;
+}
+
+.libro-img {
+    width: 250px;
+    cursor: pointer;
+}
+
+.icono-redes-sociales img {
+    width: 50px;
+    cursor: pointer;
+    justify-content: space-around;
+}
+
+/* Css productos*/
+#Catalogo {
+    display: flex;
+    flex-flow: row wrap;
+    margin: 10px 0px;
+    justify-content: space-between;
+}
+
+.Productos {
+    padding: 30px 50px;
+}
+
+.producto {
+    width: 300px;
+    height: 500px;
+    border: 1px dashed #f2b4b4;
+    padding: 15px;
+    margin: 10px 10px;
+    border-radius: 12px;
+    background: #fff;
+    transition: box-shaow 0.3s ease;
+}
+
+.producto:hover {
+    box-shadow: 0 8px 10px rgba(0, 0, 0, 2);
+}
+
+.imagen-producto img {
+    width: 100%;
+    border-radius: 20px;
+    transition: transform 0.4s ease;
+}
+
+.imagen-producto img:hover {
+    transform: scale(1.1);
+}
+
+.nombre-producto {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 5px 0 10px;
+}
+
+.descrip-producto {
+    font-size: 14px;
+    color: #555;
+    height: 65px;
+}
+
+.precio {
+    font-size: 20px;
+    font-weight: 700;
+    color: #000;
+    margin: 5px 0 20px;
+}
+
+.boton-agregar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #0054ff;
+    color: #fff;
+    font-size: 22px;
+    border: none;
+    cursor: pointer;
+    margin-left: none;
+}
+
+
+/* -------- Caja de Registro -------- */
+.form-box {
+    background-color: white;
+    width: 500px;
+    border: 2px solid #ccc;
+    padding: 50px;
+    text-align: center;
+    justify-items: flex-start;
+}
+
+.form-box h2 {
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.form-box p {
+    font-size: 14px;
+    color: #666;
+}
+
+.input-text {
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 12px;
+    background: #1a73e8;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.divider {
+    margin: 20px 0;
+    font-size: 20px;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    width: 100%;
+    padding: 14px 18px;
+
+    border: none;
+    border-radius: 30px;
+
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+/* Google */
+.google {
+    background: #97bbeb;
+    color: #fff;
+}
+
+/* Celular */
+.phone {
+    background: #28d97a;
+    color: #fff;
+}
+
+.phone img {
+    color: #000;
+}
+
+/* Facebook */
+.facebook {
+    background: #3b5998;
+    color: #fff;
+}
+
+.facebook img {
+    color: #0054ff;
+    background: white;
+    border-radius: 10px;
+}
+
+/* Apple */
+.apple {
+    background: black;
+    color: white;
+}
+
+.apple img {
+    filter: invert(1)
+}
+
+/* Ya tengo cuenta */
+.have-account {
+    background: #ffffff;
+    color: #28d97a;
+    border: 2px solid #28d97a;
+}
+
+.links {
+    margin-top: 20px;
+    font-size: 12px;
+}
+
+.links a {
+    text-decoration: none;
+    color: #0077cc;
+}
+
+/*equipo*/
+.contenedor-equipo {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    /* 5 columnas iguales */
+    grid-template-rows: repeat(6, auto);
+    /* 6 filas */
+    gap: 15px;
+    width: 100%;
+}
+
+.linea-equipo {
+    grid-column: 1 / 6;
+    height: 2px;
+    background: #999;
+    padding: 0px 0px;
+}
+
+.foto-equipo img {
+    width: 150px;
+    height: 120px;
+    object-fit: cover;
+}
+
+/*diseño de article para algunas paginas*/
+.equipo {
+    max-width: 100%;
+    padding: 10px 30px;
+    font-family: Arial, sans-serif;
+}
+
+.equipo h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.equipo hr {
+    margin-bottom: 30px;
+}
+
+.equipo-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 25px;
+}
+
+.miembro {
+    text-align: center;
+    font-size: 13px;
+}
+
+.miembro img {
+    width: 150px;
+    height: 120px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.miembro h4 {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.miembro span {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.miembro p {
+    line-height: 1.5;
+    color: #444;
+}
+
+
+/*Breakpoint para configurar el aspecto visual desd un smartphone*/
+@media (max-width: 950px) {
+
+    /*menu de opciones*/
+    #menu-hamburguesa {
+        display: none;
+    }
+
+    .icon {
+        height: 35px;
+        padding: 5px 10px;
+        background: #4033f7;
+        display: block;
+        justify-items: auto;
+    }
+
+    .image-box img {
+        display: none;
+    }
+
+    .image-box3 img {
+        display: none;
+    }
+
+    .text-area {
+        max-width: 100%;
+    }
+
+    nav ul {
+        display: block;
+        padding: 10px 2px;
+        height: auto;
+    }
+}
+
+@media (min-width: 2200px) {
+    .image-box3 img {
+        display: none;
+    }
+
+
+}
